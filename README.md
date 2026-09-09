@@ -18,6 +18,7 @@
     <li><a href="https://github.com/stuarthayhurst/alphabetical-grid-extension">Alphabetical App Grid Extension</a>: A GNOME extension to alphabetically order the app grid and folders</li>
     <li><a href="https://github.com/stuarthayhurst/privacy-menu-extension">Privacy Quick Settings Extension</a>: A GNOME extension to add quick settings toggles for privacy settings</li>
     <li><a href="https://github.com/stuarthayhurst/remove-app-menu-extension">Remove App Menu Extension</a>: A GNOME extension to remove the app menu in the top right</li>
+    <li><a href="https://github.com/stuarthayhurst/shexli-github-action">Shexli GitHub Action</a>: A GitHub action to automate checking GNOME extenions with Shexli</li>
   <h4>Themes + wallpapers:</h4>
     <li><a href="https://github.com/stuarthayhurst/argon-icon-theme">Argon Icon Theme</a>: A minimal icon theme for GNOME shell</li>
     <li><a href="https://github.com/stuarthayhurst/argon-grub-theme">Argon GRUB Theme</a>: A customisable but minimal theme for GRUB, with selectable fonts, sizes and wallpapers</li>
