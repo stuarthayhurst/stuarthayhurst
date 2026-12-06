@@ -40,7 +40,7 @@
   <span><img src="images/debian.png"></span>
 </p>
 
-  - I write small projects and contributions in my free time
+  - I make small projects and contributions in my free time
     - Currently, I'm interested in kernel programming, graphics programming and AVX / SIMD optimisation
     - I'm also contributing to and maintaining a handful GNOME extensions
     - Additionally, I maintain a [driver](https://github.com/stuarthayhurst/corsair-void-driver) for Corsair Void headsets and try to improve Linux on the devices I use
